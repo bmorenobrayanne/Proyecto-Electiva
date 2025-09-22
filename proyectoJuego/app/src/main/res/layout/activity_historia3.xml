@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".historia3">
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="¿Qué son los sismos?"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:shadowColor="#80000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Opciones de respuesta -->
+    <RadioGroup
+        android:id="@+id/rgOpciones"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_texto_transparente"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <RadioButton
+            android:id="@+id/rbOpcion1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Son bombas atómicas de EU."
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:buttonTint="@color/teal_700"
+            android:padding="8dp"/>
+
+        <RadioButton
+            android:id="@+id/rbOpcion2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Son los movimientos de placas tectónicas"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:buttonTint="@color/teal_700"
+            android:padding="8dp"/>
+
+        <RadioButton
+            android:id="@+id/rbOpcion3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Son olas del mar, alto oleaje"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:buttonTint="@color/teal_700"
+            android:padding="8dp"/>
+
+        <RadioButton
+            android:id="@+id/rbOpcion4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Furia del demonio"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:buttonTint="@color/teal_700"
+            android:padding="8dp"/>
+    </RadioGroup>
+
+    <!-- Botón Enviar -->
+    <Button
+        android:id="@+id/btnEnviar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar respuesta"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:background="@drawable/btn_primary"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/rgOpciones"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
